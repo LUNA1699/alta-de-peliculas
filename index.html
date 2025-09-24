@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alta de Películas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="app">
+        <header class="topbar">
+            <div class="traffic">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <div class="title">Alta</div>
+            <button id="themeToggle" class="toggle-btn">🌙</button>
+        </header>
+
+        <div class="container">
+            <!-- Título visible solo al inicio -->
+            <h1 id="startTitle" class="heading start-title">Alta de Películas</h1>
+
+            <!-- Card formulario (oculto al inicio) -->
+            <div class="card" style="display:none;">
+                <form id="movieForm">
+                    <div class="field">
+                        <label for="title">Título</label>
+                        <input type="text" id="title" name="title" required placeholder="Ej. Avatar 2">
+                    </div>
+                    <div class="field">
+                        <label for="genre">Género</label>
+                        <input type="text" id="genre" name="genre" placeholder="Ej. Ciencia ficción">
+                    </div>
+                    <div class="field">
+                        <label for="duration">Duración (minutos)</label>
+                        <input type="number" id="duration" name="duration" placeholder="Ej. 180">
+                    </div>
+                    <div class="actions">
+                        <button type="submit" class="btn primary">Guardar</button>
+                        <button type="button" id="clearBtn" class="btn ghost">Limpiar</button>
+                        <button type="button" id="closeBtn" class="btn neutral">Cerrar</button>
+                    </div>
+                </form>
+                <div id="status" class="status"></div>
+            </div>
+
+            <!-- Botón iniciar -->
+            <button id="openBtn" class="btn primary open-btn">Iniciar</button>
+        </div>
+
+        <section class="saved-list">
+            <h2>Películas Guardadas</h2>
+            <ul id="movies"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
